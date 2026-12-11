@@ -10,14 +10,16 @@ function checkPrime(num){
 function fooBar(nums) {
   let arr = [];
   for (let i = nums; i >= 1; i--) {
-    if (i % 3 == 0) {
-      arr.push("Foo")
-    } else if (i % 5 == 0) {
-      arr.push("Bar");
-    } else if (i % 15 == 0){
-      arr.push("FooBar")
-    } else if (!checkPrime(i)){
+    if (!checkPrime(i)) {
+      if (i % 3 == 0) {
+        arr.push("Foo")
+      } else if (i % 5 == 0) {
+        arr.push("Bar");
+      } else if (i % 3 == 0 && i % 5 == 0) {
+        arr.push("FooBar")
+      } else {
         arr.push(i)
+      }
     }
     // console.log(arr);
     // console.log(i)

@@ -23,7 +23,9 @@ async function fetchApi() {
     })
   } catch (e) {
     console.error(`Fail fetch : ${e}`)
-    }
+  } finally {
+    console.log("End")
+  }
 }
 
 
